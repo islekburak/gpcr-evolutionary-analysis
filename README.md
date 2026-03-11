@@ -18,7 +18,7 @@ The analysis pipeline includes:
 
 ## Example Results
 
-![Phylogenetic Tree](figures/figure2_phylogeny.png)
+![Phylogenetic Tree](figures/treeplot.png)
 
 Phylogenetic reconstruction of the Frizzled receptor family across the eukaryotic lineage.
 
@@ -26,7 +26,7 @@ Phylogenetic reconstruction of the Frizzled receptor family across the eukaryoti
 
 A full research-style description of the analysis, methods and results can be found here:
 
-**[Full Research Overview](manuscript/frizzled4_evolutionary_analysis.md)**
+**[Full Research Overview](doc/frizzled4_evolutionary_analysis.md)**
 
 ## Repository Structure
 
