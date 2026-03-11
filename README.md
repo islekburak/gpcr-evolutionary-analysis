@@ -34,7 +34,7 @@ A full research-style description of the analysis, methods and results can be fo
 - `alignments/` – multiple sequence alignments
 - `trees/` – phylogenetic tree outputs
 - `figures/` – visualizations generated from the analysis
-- `manuscript/` – research-style documentation of the project
+- `doc/` – research-style documentation of the project
 
 ## Author
 
